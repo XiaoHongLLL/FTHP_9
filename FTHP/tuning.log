@@ -1,0 +1,2 @@
+nohup: ignoring input
+SyntaxError: Non-UTF-8 code starting with '\xa1' in file /home/linux/7T/lyh/FlowMatching-THP-8/tune_params_full.py on line 23, but no encoding declared; see https://python.org/dev/peps/pep-0263/ for details
